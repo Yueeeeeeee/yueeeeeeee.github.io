@@ -113,6 +113,10 @@ My research lies at the intersection of reinforcement learning for long-horizon 
 **Zhenrui Yue\***, Gongxiaohui Chen\*, Huimin Zeng, Honglei Zhuang, Jiashuo Sun, Zhen Han, Dong Wang \
 *arXiv 2026* [[Paper](https://arxiv.org/abs/2611.24059)] [[Code](https://github.com/Yueeeeeeee/MRPD)]
 
+- **The Cartesian Shortcut: Re-evaluate Vision Reasoning in Polar Coordinate Space** \
+Xia Hu, **Zhenrui Yue**, Brian Potetz, Howard Zhou, Leonidas Guibas, Chun-Ta Lu, Zhicheng Wang \
+*ICLR 2027* [[Paper](https://arxiv.org/abs/2605.09883)] [[Code](https://github.com/google-deepmind/polaris-bench)]
+
 - **Dr. Zero: Self-Evolving Search Agents without Training Data** \
 **Zhenrui Yue**, Kartikeya Upasani, Xianjun Yang, Suyu Ge, Shaoliang Nie, Yuning Mao, Zhe Liu, Dong Wang \
 *COLM 2026* [[Paper](https://arxiv.org/abs/2601.07055)] [[Code](https://github.com/facebookresearch/drzero)]
